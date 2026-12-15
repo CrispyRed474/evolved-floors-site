@@ -1,0 +1,65 @@
+/* Evolved Floors design reference V1.0.0
+   Palette is limited to the four approved colours.
+   Sand is for rules, notes and empty photo slots, not for body text. */
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/source-serif-4-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/inter-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/inter-500.woff2") format("woff2");
+}
+
+:root {
+  --forest: #193d34;
+  --ivory: #f6f3eb;
+  --charcoal: #202c33;
+  --sand: #e7dcc8;
+  --paper: #fffcf7;
+  --line: rgba(32, 44, 51, 0.16);
+  --danger: #8c1d1d;
+  --serif: "Source Serif 4", "Palatino Linotype", Palatino, serif;
+  --sans: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --text: 1.125rem;
+  --leading: 1.55;
+  --h1: clamp(2.5rem, 5vw, 4.5rem);
+  --h2: clamp(1.85rem, 3vw, 2.75rem);
+  --h3: clamp(1.25rem, 2vw, 1.6rem);
+  --measure: 38rem;
+  --page: min(74rem, calc(100% - 2rem));
+  --gap: 1.25rem;
+  --section: 4.5rem;
+  --header: 4.25rem;
+  --sticky: 4.5rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page: min(74rem, calc(100% - 3rem));
+    --section: 6rem;
+  }
+}

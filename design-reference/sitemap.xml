@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Proposed production sitemap for the WordPress staging build.
+     This design reference is noindex and must not be submitted. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://evolvedfloors.com.au/</loc></url>
+  <url><loc>https://evolvedfloors.com.au/commercial-projects/</loc></url>
+  <url><loc>https://evolvedfloors.com.au/commercial-flooring/</loc></url>
+  <url><loc>https://evolvedfloors.com.au/projects/gold-coast-office/</loc></url>
+</urlset>
